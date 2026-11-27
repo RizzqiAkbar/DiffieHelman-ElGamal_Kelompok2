@@ -301,22 +301,6 @@ for c1, c2 in cipher:
 
 ---
 
-## Cara Menjalankan Program
-
-1. Pastikan **Python 3.10+** sudah terpasang di sistem Anda.
-2. Kloning repositori ini dan masuk ke direktori proyek:
-   ```bash
-   git clone <url-repositori-anda>
-   cd <nama-folder-repositori>
-   ```
-3. Jalankan skrip utama:
-   ```bash
-   python nama_file_program.py
-   ```
-4. Masukkan pesan teks (contoh: `HALO` atau `KRIPTOGRAFI`) saat diminta pada tahap simulasi ElGamal.
-
----
-
 ## Batasan Keamanan
 
 * **Ukuran Prima Kecil:** Bilangan prima $p < 5000$ dapat dipecahkan dengan serangan *brute-force* dalam hitungan milidetik. Sistem nyata mensyaratkan bilangan prima minimal **2048-bit** atau *Elliptic Curve Cryptography* (ECC).
